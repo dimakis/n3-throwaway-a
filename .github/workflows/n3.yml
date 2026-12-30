@@ -1,0 +1,7 @@
+name: n3
+on: workflow_dispatch
+jobs:
+  n3:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo n3
